@@ -1,0 +1,243 @@
+{
+  "events": {
+    "guard_gate": [
+      {
+        "speaker": "guard",
+        "text": "Quick. Main door locks at eleven-forty.",
+        "delay": 0.6
+      },
+      {
+        "speaker": "guard",
+        "text": "After that, OUT only through the machine.",
+        "delay": 0.2
+      }
+    ],
+    "guard_register": [
+      {
+        "speaker": "guard",
+        "text": "Write your name in the register first.",
+        "delay": 0.3
+      }
+    ],
+    "turnstile_locked": [
+      {
+        "speaker": "guard",
+        "text": "Register first. Then the gate.",
+        "delay": 0.0
+      }
+    ],
+    "biometric_dup": [
+      {
+        "speaker": "thought",
+        "text": "Duplicate entry? I only just got here.",
+        "delay": 0.6
+      }
+    ],
+    "notice_record": [
+      {
+        "speaker": "thought",
+        "text": "Practical record, nine A.M. That's why I'm here.",
+        "delay": 0.3
+      }
+    ],
+    "after_blackout": [
+      {
+        "speaker": "thought",
+        "text": "Eleven-forty... the main door.",
+        "delay": 0.8
+      }
+    ],
+    "session_open": [
+      {
+        "speaker": "thought",
+        "text": "Session open? What session?",
+        "delay": 0.6
+      }
+    ],
+    "glass_locked": [
+      {
+        "speaker": "thought",
+        "text": "Locked. Where did the guard go?",
+        "delay": 0.8
+      }
+    ],
+    "loop_enter": [
+      {
+        "speaker": "thought",
+        "text": "This corridor... it was never this long.",
+        "delay": 1.0
+      }
+    ],
+    "note02_front": [
+      {
+        "speaker": "thought",
+        "text": "Already left? I just walked in.",
+        "delay": 0.5
+      }
+    ],
+    "note02_back": [
+      {
+        "speaker": "thought",
+        "text": "Check my bag?",
+        "delay": 0.4
+      }
+    ],
+    "loop_rules": [
+      {
+        "speaker": "thought",
+        "text": "Walk. If something is wrong, turn back.",
+        "delay": 0.4
+      }
+    ],
+    "loop_done": [
+      {
+        "speaker": "thought",
+        "text": "It let me through.",
+        "delay": 1.0
+      }
+    ],
+    "room102": [
+      {
+        "speaker": "thought",
+        "text": "Strength sixty. One bench too many.",
+        "delay": 0.8
+      }
+    ],
+    "note04_front": [
+      {
+        "speaker": "thought",
+        "text": "Not the first copy? Of what?",
+        "delay": 0.5
+      }
+    ],
+    "priya_card": [
+      {
+        "speaker": "thought",
+        "text": "Priya. She used to be in the library every evening.",
+        "delay": 0.4
+      }
+    ],
+    "mirror": [
+      {
+        "speaker": "thought",
+        "text": "Did it just... move after me?",
+        "delay": 0.6
+      }
+    ],
+    "cooler_red": [
+      {
+        "speaker": "thought",
+        "text": "Rust. It's just rust.",
+        "delay": 0.4
+      }
+    ],
+    "pa_roll": [
+      {
+        "speaker": "pa_whisper",
+        "text": "Twenty-four... B S C... twenty-eight.",
+        "delay": 0.0
+      }
+    ],
+    "footsteps_caption": [
+      {
+        "speaker": "caption",
+        "text": "[footsteps behind you]",
+        "delay": 0.0
+      }
+    ],
+    "stair_still_one": [
+      {
+        "speaker": "thought",
+        "text": "Still one. That's not possible.",
+        "delay": 0.5
+      }
+    ],
+    "kavin_not_up": [
+      {
+        "speaker": "kavin",
+        "text": "Not up, go down.",
+        "delay": 0.2
+      }
+    ],
+    "kavin_meet": [
+      {
+        "speaker": "thought",
+        "text": "Kavin?",
+        "delay": 0.2
+      },
+      {
+        "speaker": "kavin",
+        "text": "To go up, keep going down.",
+        "delay": 0.6
+      },
+      {
+        "speaker": "kavin",
+        "text": "My ID is in two zero four. Don't leave it there.",
+        "delay": 0.8
+      }
+    ],
+    "kavin_again": [
+      {
+        "speaker": "kavin",
+        "text": "You can't skip me. Take the note.",
+        "delay": 0.2
+      }
+    ],
+    "stair_signs": [
+      {
+        "speaker": "thought",
+        "text": "B-three... and the next one says two.",
+        "delay": 0.4
+      }
+    ],
+    "f2_arrive": [
+      {
+        "speaker": "thought",
+        "text": "The second floor. The note said not to come here.",
+        "delay": 0.8
+      }
+    ],
+    "room201": [
+      {
+        "speaker": "thought",
+        "text": "My note. Unfolded. Taped to the door.",
+        "delay": 0.4
+      }
+    ],
+    "room202": [
+      {
+        "speaker": "thought",
+        "text": "Four names. And one empty row.",
+        "delay": 0.4
+      }
+    ],
+    "room203": [
+      {
+        "speaker": "thought",
+        "text": "That's me. Walking the corridor downstairs.",
+        "delay": 0.6
+      }
+    ],
+    "room204": [
+      {
+        "speaker": "thought",
+        "text": "Kavin's ID card.",
+        "delay": 0.4
+      }
+    ],
+    "lift_down": [
+      {
+        "speaker": "thought",
+        "text": "It only goes down.",
+        "delay": 0.4
+      }
+    ],
+    "b1_arrive": [
+      {
+        "speaker": "thought",
+        "text": "The basement. Records.",
+        "delay": 0.6
+      }
+    ]
+  }
+}

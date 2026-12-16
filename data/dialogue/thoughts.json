@@ -1,0 +1,51 @@
+{
+  "events": {
+    "lobby_enter": [
+      {
+        "speaker": "thought",
+        "text": "Just get the notebook and go.",
+        "delay": 1.8
+      }
+    ],
+    "note_read": [
+      {
+        "speaker": "thought",
+        "text": "Second floor? ...Somebody's idea of a joke.",
+        "delay": 0.6
+      }
+    ],
+    "register_open": [
+      {
+        "speaker": "thought",
+        "text": "That's my handwriting.",
+        "delay": 0.8
+      },
+      {
+        "speaker": "thought",
+        "text": "I wasn't in class today.",
+        "delay": 1.0
+      }
+    ],
+    "no_notebook": [
+      {
+        "speaker": "thought",
+        "text": "I left it right here.",
+        "delay": 0.7
+      }
+    ],
+    "corridor_long": [
+      {
+        "speaker": "thought",
+        "text": "Was this corridor always this long?",
+        "delay": 0.8
+      }
+    ],
+    "note_vanished": [
+      {
+        "speaker": "thought",
+        "text": "I put it in my bag. I know I did.",
+        "delay": 0.5
+      }
+    ]
+  }
+}

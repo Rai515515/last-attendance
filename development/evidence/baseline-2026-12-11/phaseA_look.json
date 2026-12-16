@@ -1,0 +1,123 @@
+{
+  "checks": [
+    {
+      "check": "boot screen asks for a tap and shows the Silent-mode hint",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "check": "look portico: within the phone budget",
+      "detail": "57040 triangles, 298 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look guard_cabin: within the phone budget",
+      "detail": "15060 triangles, 48 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look lobby_north: within the phone budget",
+      "detail": "25737 triangles, 108 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look lobby_west: within the phone budget",
+      "detail": "30226 triangles, 87 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look f1_corridor: within the phone budget",
+      "detail": "45942 triangles, 284 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look f1_to_101: within the phone budget",
+      "detail": "31832 triangles, 202 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look loop_far: within the phone budget",
+      "detail": "13678 triangles, 153 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look f2_corridor: within the phone budget",
+      "detail": "33406 triangles, 198 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look records: within the phone budget",
+      "detail": "25747 triangles, 84 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look rollcall: within the phone budget",
+      "detail": "36610 triangles, 266 draw calls",
+      "pass": true
+    },
+    {
+      "check": "look hub_glass: within the phone budget",
+      "detail": "14682 triangles, 67 draw calls",
+      "pass": true
+    }
+  ],
+  "mode": "look",
+  "passed": true,
+  "perf": [
+    {
+      "draw_calls": 298,
+      "triangles": 57040,
+      "where": "look portico"
+    },
+    {
+      "draw_calls": 48,
+      "triangles": 15060,
+      "where": "look guard_cabin"
+    },
+    {
+      "draw_calls": 108,
+      "triangles": 25737,
+      "where": "look lobby_north"
+    },
+    {
+      "draw_calls": 87,
+      "triangles": 30226,
+      "where": "look lobby_west"
+    },
+    {
+      "draw_calls": 284,
+      "triangles": 45942,
+      "where": "look f1_corridor"
+    },
+    {
+      "draw_calls": 202,
+      "triangles": 31832,
+      "where": "look f1_to_101"
+    },
+    {
+      "draw_calls": 153,
+      "triangles": 13678,
+      "where": "look loop_far"
+    },
+    {
+      "draw_calls": 198,
+      "triangles": 33406,
+      "where": "look f2_corridor"
+    },
+    {
+      "draw_calls": 84,
+      "triangles": 25747,
+      "where": "look records"
+    },
+    {
+      "draw_calls": 266,
+      "triangles": 36610,
+      "where": "look rollcall"
+    },
+    {
+      "draw_calls": 67,
+      "triangles": 14682,
+      "where": "look hub_glass"
+    }
+  ]
+}

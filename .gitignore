@@ -1,0 +1,10 @@
+.godot/
+build/
+*.translation
+.import/
+export_credentials.cfg
+_downloads/
+_archive/build-*/
+.testsnap/
+*.csv.import
+*.translation

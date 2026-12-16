@@ -1,0 +1,166 @@
+{
+  "comment": "Chapter 4/5 lines. unused=false: the Phase 4 lines are now live. {name} lines are subtitle-only by rule.",
+  "unused": false,
+  "events": {
+    "guard_records": [
+      {
+        "speaker": "thought",
+        "text": "I know these names.  Arjun was a senior.  Priya used to be in the library.  Karthik... I heard he moved away.",
+        "delay": 0.8
+      },
+      {
+        "speaker": "thought",
+        "text": "Then why does every entry say departure not recorded?",
+        "delay": 0.4
+      },
+      {
+        "speaker": "guard",
+        "text": "Because nobody signed them out.",
+        "delay": 0.5
+      },
+      {
+        "speaker": "thought",
+        "text": "But they left, didn't they?",
+        "delay": 0.4
+      },
+      {
+        "speaker": "guard",
+        "text": "That is what their families were told.",
+        "delay": 0.6
+      },
+      {
+        "speaker": "guard",
+        "text": "I'm going to check the generator.  The PA room's open.  Go and see what it wrote about you.",
+        "delay": 0.8
+      }
+    ],
+    "guard_leaves": [
+      {
+        "speaker": "thought",
+        "text": "He takes his torch and goes.  The generator door clicks open behind him.",
+        "delay": 0.3
+      }
+    ],
+    "register_taken": [
+      {
+        "speaker": "thought",
+        "text": "Every row open.  Four names, and mine.",
+        "delay": 0.2
+      }
+    ],
+    "torch_found": [
+      {
+        "speaker": "thought",
+        "text": "Still on.  The battery should be dead by now.",
+        "delay": 0.2
+      }
+    ],
+    "clipboard": [
+      {
+        "speaker": "thought",
+        "text": "The key tag for the PA room.  Returned at 11:40.",
+        "delay": 0.2
+      }
+    ],
+    "pa_room": [
+      {
+        "speaker": "thought",
+        "text": "Every screen is on.  The room smells of hot dust.",
+        "delay": 0.3
+      }
+    ],
+    "pa_monitor": [
+      {
+        "speaker": "thought",
+        "text": "That's me.  Sitting in 101.",
+        "delay": 0.6
+      },
+      {
+        "speaker": "thought",
+        "text": "I'm not in 101.",
+        "delay": 0.5
+      }
+    ],
+    "cctv_photo": [
+      {
+        "speaker": "thought",
+        "text": "A still.  One copy.  The printer didn't ask.",
+        "delay": 0.2
+      }
+    ],
+    "karthik_log": [
+      {
+        "speaker": "thought",
+        "text": "Karthik entered.  He never left on paper.",
+        "delay": 0.2
+      }
+    ],
+    "pa_own_voice": [
+      {
+        "speaker": "pa",
+        "text": "Attendance is mandatory.  Please return to Classroom 101.",
+        "delay": 0.2
+      },
+      {
+        "speaker": "thought",
+        "text": "That's my voice.  I never said that.",
+        "delay": 0.5
+      }
+    ],
+    "pa_call": [
+      {
+        "speaker": "pa",
+        "text": "One student has yet to complete attendance.",
+        "delay": 0.4
+      },
+      {
+        "speaker": "pa",
+        "text": "Please return to Classroom 101.",
+        "delay": 1.2
+      }
+    ],
+    "ch5_arrive": [
+      {
+        "speaker": "thought",
+        "text": "The benches are full.  I can't see anyone's face.",
+        "delay": 0.5
+      },
+      {
+        "speaker": "kavin",
+        "text": "Don't answer when your name is called.",
+        "delay": 2.2
+      }
+    ],
+    "after_rollcall": [
+      {
+        "speaker": "thought",
+        "text": "The lights are going out behind me.",
+        "delay": 0.3
+      },
+      {
+        "speaker": "thought",
+        "text": "Don't run into the dark.  Run ahead of it.",
+        "delay": 1.0
+      }
+    ],
+    "chase_end": [
+      {
+        "speaker": "thought",
+        "text": "The lobby.  The glass.  The rain.",
+        "delay": 0.4
+      },
+      {
+        "speaker": "thought",
+        "text": "He's outside again.",
+        "delay": 1.4
+      }
+    ],
+    "kavin_signed_out": [
+      {
+        "speaker": "kavin",
+        "text": "Because nobody signed them out.",
+        "delay": 0.0
+      }
+    ]
+  }
+}

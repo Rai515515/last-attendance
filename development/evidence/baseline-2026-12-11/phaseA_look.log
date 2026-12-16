@@ -1,0 +1,17 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 4.6 (Core Profile) Mesa 26.2.5-arch1.1 - Compatibility - Using Device: AMD - AMD Radeon Graphics (radeonsi, renoir, ACO, DRM 3.64, 7.2.11-arch1-1)
+
+AUTOTEST PASS: boot screen asks for a tap and shows the Silent-mode hint 
+AUTOTEST PASS: look portico: within the phone budget 57040 triangles, 298 draw calls
+AUTOTEST PASS: look guard_cabin: within the phone budget 15060 triangles, 48 draw calls
+AUTOTEST PASS: look lobby_north: within the phone budget 25737 triangles, 108 draw calls
+AUTOTEST PASS: look lobby_west: within the phone budget 30226 triangles, 87 draw calls
+AUTOTEST PASS: look f1_corridor: within the phone budget 45942 triangles, 284 draw calls
+AUTOTEST PASS: look f1_to_101: within the phone budget 31832 triangles, 202 draw calls
+AUTOTEST PASS: look loop_far: within the phone budget 13678 triangles, 153 draw calls
+AUTOTEST PASS: look f2_corridor: within the phone budget 33406 triangles, 198 draw calls
+AUTOTEST PASS: look records: within the phone budget 25747 triangles, 84 draw calls
+STORY T26
+AUTOTEST PASS: look rollcall: within the phone budget 36610 triangles, 266 draw calls
+AUTOTEST PASS: look hub_glass: within the phone budget 14682 triangles, 67 draw calls
+AUTOTEST DONE: 12 checks, 0 failed

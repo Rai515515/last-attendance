@@ -1,0 +1,55 @@
+name,url,author,licence,date,notes
+art_source/chatgpt/refs/rollcaller.png,https://chatgpt.com,generated with ChatGPT by Rahul,owned by user under OpenAI terms,2026-12-14,reference only
+art_source/chatgpt/refs/mess_count.png,https://chatgpt.com,generated with ChatGPT by Rahul,owned by user under OpenAI terms,2026-12-14,reference only
+art_source/chatgpt/refs/monitor.png,https://chatgpt.com,generated with ChatGPT by Rahul,owned by user under OpenAI terms,2026-12-14,reference only
+art_source/chatgpt/refs/warden.png,https://chatgpt.com,generated with ChatGPT by Rahul,owned by user under OpenAI terms,2026-12-14,reference only
+art_source/chatgpt/refs/invigilator_sari.png,https://chatgpt.com,generated with ChatGPT by Rahul,owned by user under OpenAI terms,2026-12-14,reference only
+art_source/downloads/meshy/rollcaller.glb,https://www.meshy.ai,Generated with Meshy 6 Lite (Free plan),CC BY 4.0 (credit Meshy),2026-12-14,Roll-Caller; 58072 tris; input ChatGPT sheet
+art_source/downloads/meshy/mess_count.glb,https://www.meshy.ai,Generated with Meshy 6 Lite (Free plan),CC BY 4.0 (credit Meshy),2026-12-14,Mess Count; 90788 tris; input ChatGPT sheet
+art_source/downloads/meshy/monitor.glb,https://www.meshy.ai,Generated with Meshy 6 Lite (Free plan),CC BY 4.0 (credit Meshy),2026-12-14,Monitor; 199114 tris; input ChatGPT sheet
+art_source/downloads/meshy/warden.glb,https://www.meshy.ai,Generated with Meshy 6 Lite (Free plan),CC BY 4.0 (credit Meshy),2026-12-14,Warden; 101126 tris; input ChatGPT sheet
+art_source/downloads/meshy/invigilator.glb,https://www.meshy.ai,Generated with Meshy 6 Lite (Free plan),CC BY 4.0 (credit Meshy),2026-12-14,Invigilator; 64036 tris; input ChatGPT sheet
+art_source/downloads/polyhaven/standing_chalkboard_01/standing_chalkboard_01.gltf,https://polyhaven.com/a/standing_chalkboard_01,ParzivalCG,CC0,2026-12-14,chalkboard (REJECTED: street sign easel); 2372 tris
+art_source/downloads/polyhaven/mounted_fluorescent_lights/mounted_fluorescent_lights.gltf,https://polyhaven.com/a/mounted_fluorescent_lights,Ulan Cabanilla,CC0,2026-12-14,tube light (pick); 17820 tris - DECIMATE
+art_source/downloads/polyhaven/vintage_day_bed/vintage_day_bed.gltf,https://polyhaven.com/a/vintage_day_bed,Aron Łyczek,CC0,2026-12-14,hostel bed (backup); 2715 tris
+art_source/downloads/polyhaven/old_bed_frame/old_bed_frame.gltf,https://polyhaven.com/a/old_bed_frame,Luca B,CC0,2026-12-14,hostel bed (pick); 49990 tris - DECIMATE
+art_source/downloads/polyhaven/painted_wooden_cabinet_02/painted_wooden_cabinet_02.gltf,https://polyhaven.com/a/painted_wooden_cabinet_02,Kirill Sannikov,CC0,2026-12-14,cupboard (backup); 966 tris
+art_source/downloads/polyhaven/painted_wooden_cabinet/painted_wooden_cabinet.gltf,https://polyhaven.com/a/painted_wooden_cabinet,Kirill Sannikov,CC0,2026-12-14,cupboard (pick); 2227 tris
+art_source/downloads/polyhaven/brass_pot_01/brass_pot_01.gltf,https://polyhaven.com/a/brass_pot_01,Rico Cilliers,CC0,2026-12-14,canteen vessel (pick); 3760 tris - DECIMATE
+art_source/downloads/polyhaven/pot_enamel_01/pot_enamel_01.gltf,https://polyhaven.com/a/pot_enamel_01,Kuutti Siitonen,CC0,2026-12-14,canteen vessel (backup); 11416 tris - DECIMATE
+art_source/downloads/polyhaven/brass_pan_01/brass_pan_01.gltf,https://polyhaven.com/a/brass_pan_01,Rico Cilliers,CC0,2026-12-14,canteen pan (pick); 4340 tris - DECIMATE
+art_source/downloads/polyhaven/large_iron_gate/large_iron_gate.gltf,https://polyhaven.com/a/large_iron_gate,Josh Dean,CC0,2026-12-14,compound gate (pick); 38140 tris - DECIMATE
+art_source/downloads/polyhaven/metal_trash_can/metal_trash_can.gltf,https://polyhaven.com/a/metal_trash_can,GurJas Studios,CC0,2026-12-14,dumpster (pick); 13960 tris - DECIMATE
+art_source/downloads/polyhaven/worn_metal_rack/worn_metal_rack.gltf,https://polyhaven.com/a/worn_metal_rack,Luca B,CC0,2026-12-14,storage rack (pick); 6372 tris - DECIMATE
+art_source/downloads/polyhaven/dead_tree_trunk/dead_tree_trunk.gltf,https://polyhaven.com/a/dead_tree_trunk,Rob Tuytel,CC0,2026-12-14,night tree (REJECTED: a log, not a tree); 101802 tris
+art_source/downloads/meshy/backbencher.glb,https://www.meshy.ai,Generated with Meshy 6 Lite (Free plan),CC BY 4.0 (credit Meshy),2026-12-14,Backbencher (chase monster); input ChatGPT picture
+art_source/downloads/meshy/drowned_one.glb,https://www.meshy.ai,Generated with Meshy 6 Lite (Free plan),CC BY 4.0 (credit Meshy),2026-12-14,Drowned One (jumpscare ghost); input ChatGPT picture
+audio/sfx/scream.ogg,(generated locally with ffmpeg),Claude Code,original/CC0,2026-12-14,jumpscare scream
+audio/sfx/heartbeat.ogg,(generated locally with ffmpeg),Claude Code,original/CC0,2026-12-14,campus horror sound
+audio/sfx/ghost_breath.ogg,(generated locally with ffmpeg),Claude Code,original/CC0,2026-12-14,campus horror sound
+audio/sfx/cc0/keys.ogg,https://opengameart.org/content/100-cc0-sfx,rubberduck,CC0 1.0,2026-12-15,Warden keys (from key_open_01.ogg; mono + loudness normalised)
+audio/sfx/cc0/glass.ogg,https://opengameart.org/content/100-cc0-sfx,rubberduck,CC0 1.0,2026-12-15,thrown bottle (from glass_02.ogg; mono + loudness normalised)
+audio/sfx/cc0/clang.ogg,https://opengameart.org/content/100-cc0-sfx,rubberduck,CC0 1.0,2026-12-15,thrown tumbler (from metal_04.ogg; mono + loudness normalised)
+audio/sfx/cc0/tick.ogg,https://opengameart.org/content/100-cc0-sfx,rubberduck,CC0 1.0,2026-12-15,thrown chalk (from wooden_01.ogg; mono + loudness normalised)
+audio/sfx/cc0/cleaver.ogg,https://opengameart.org/content/80-cc0-rpg-sfx,rubberduck,CC0 1.0,2026-12-15,Mess Count chopping (from blade_01.ogg; mono + loudness normalised)
+audio/sfx/cc0/knock.ogg,https://opengameart.org/content/100-cc0-sfx,rubberduck,CC0 1.0,2026-12-15,door bashed (from hit_02.ogg; mono + loudness normalised)
+audio/sfx/cc0/door_slam.ogg,https://opengameart.org/content/100-cc0-sfx,rubberduck,CC0 1.0,2026-12-15,door slammed (from door_close_02.ogg; mono + loudness normalised)
+audio/sfx/cc0/roar.ogg,https://opengameart.org/content/80-cc0-rpg-sfx,rubberduck,CC0 1.0,2026-12-15,a monster has seen you (from creature_roar_01.ogg; mono + loudness normalised)
+audio/sfx/cc0/scream.ogg,https://opengameart.org/content/80-cc0-rpg-sfx,rubberduck,CC0 1.0,2026-12-15,jumpscare (from creature_roar_02.ogg; mono + loudness normalised)
+audio/sfx/cc0/breath.ogg,https://opengameart.org/content/80-cc0-rpg-sfx,rubberduck,CC0 1.0,2026-12-15,Monitor breathing (from creature_monster_02.ogg; mono + loudness normalised)
+audio/sfx/cc0/chain.ogg,https://opengameart.org/content/80-cc0-rpg-sfx,rubberduck,CC0 1.0,2026-12-15,Warden chasing (from chain_02.ogg; mono + loudness normalised)
+audio/sfx/cc0/growl.ogg,https://opengameart.org/content/80-cc0-rpg-sfx,rubberduck,CC0 1.0,2026-12-15,Invigilator / chase (from creature_monster_01.ogg; mono + loudness normalised)
+assets/models/ph/SchoolChair_01,https://polyhaven.com/a/SchoolChair_01,Poly Haven,CC0 1.0,2026-12-15,campus prop (1k glTF; textures 512 px)
+assets/models/ph/plastic_monobloc_chair_01,https://polyhaven.com/a/plastic_monobloc_chair_01,Poly Haven,CC0 1.0,2026-12-15,campus prop (1k glTF; textures 512 px)
+assets/models/ph/standing_chalkboard_01,https://polyhaven.com/a/standing_chalkboard_01,Poly Haven,CC0 1.0,2026-12-15,campus prop (1k glTF; textures 512 px)
+assets/models/ph/metal_office_desk,https://polyhaven.com/a/metal_office_desk,Poly Haven,CC0 1.0,2026-12-15,campus prop (1k glTF; textures 512 px)
+assets/models/ph/painted_wooden_bench,https://polyhaven.com/a/painted_wooden_bench,Poly Haven,CC0 1.0,2026-12-15,campus prop (1k glTF; textures 512 px)
+assets/models/ph/metal_trash_can,https://polyhaven.com/a/metal_trash_can,Poly Haven,CC0 1.0,2026-12-15,campus prop (1k glTF; textures 512 px)
+assets/models/ph/wall_clock,https://polyhaven.com/a/wall_clock,Poly Haven,CC0 1.0,2026-12-15,campus prop (1k glTF; textures 512 px)
+assets/models/ph/korean_fire_extinguisher_01,https://polyhaven.com/a/korean_fire_extinguisher_01,Poly Haven,CC0 1.0,2026-12-15,campus prop (1k glTF; textures 512 px)
+audio/sfx/steps/invigilator.ogg,project (tools/make_footsteps.py),Project original synthesis,CC0 1.0,2026-12-15,monster footfall
+audio/sfx/steps/messcount.ogg,project (tools/make_footsteps.py),Project original synthesis,CC0 1.0,2026-12-15,monster footfall
+audio/sfx/steps/monitor.ogg,project (tools/make_footsteps.py),Project original synthesis,CC0 1.0,2026-12-15,monster footfall
+audio/sfx/steps/rollcaller.ogg,project (tools/make_footsteps.py),Project original synthesis,CC0 1.0,2026-12-15,monster footfall
+audio/sfx/steps/warden.ogg,project (tools/make_footsteps.py),Project original synthesis,CC0 1.0,2026-12-15,monster footfall
+audio/sfx/hide_breath.ogg,project (tools/make_hide_audio.py),Project original synthesis,CC0 1.0,2026-12-16,breath + heartbeat loop while hiding

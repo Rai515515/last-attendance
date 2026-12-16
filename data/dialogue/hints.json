@@ -1,0 +1,161 @@
+{
+  "comment": "Stuck-player hints (scripts/hints.gd). hint_<step>_1 = a vague nudge, hint_<step>_2 = clear directions. Inner thoughts, subtitle only (no voice file).",
+  "events": {
+    "hint_register_1": [
+      {
+        "speaker": "thought",
+        "text": "The register... I never signed it."
+      }
+    ],
+    "hint_register_2": [
+      {
+        "speaker": "thought",
+        "text": "The guard's cabin by the gate. Write my name in his late-entry register."
+      }
+    ],
+    "hint_to_101_1": [
+      {
+        "speaker": "thought",
+        "text": "My notebook. It's upstairs, in 101."
+      }
+    ],
+    "hint_to_101_2": [
+      {
+        "speaker": "thought",
+        "text": "Through the lobby to Stair A, up to the first floor. 101 is the first door on the left."
+      }
+    ],
+    "hint_in_101_1": [
+      {
+        "speaker": "thought",
+        "text": "It should be here. The teacher's desk?"
+      }
+    ],
+    "hint_in_101_2": [
+      {
+        "speaker": "thought",
+        "text": "The class register is on the teacher's desk at the front of 101. Open it."
+      }
+    ],
+    "hint_leave_101_1": [
+      {
+        "speaker": "thought",
+        "text": "It's not here. I should go."
+      }
+    ],
+    "hint_leave_101_2": [
+      {
+        "speaker": "thought",
+        "text": "Walk out through the door of Classroom 101."
+      }
+    ],
+    "hint_punch_out_1": [
+      {
+        "speaker": "thought",
+        "text": "The machine downstairs... I have to punch out."
+      }
+    ],
+    "hint_punch_out_2": [
+      {
+        "speaker": "thought",
+        "text": "Down Stair A to the lobby. Press my thumb on the biometric machine."
+      }
+    ],
+    "hint_to_loop_1": [
+      {
+        "speaker": "thought",
+        "text": "The door's locked. Maybe there's another way, upstairs."
+      }
+    ],
+    "hint_to_loop_2": [
+      {
+        "speaker": "thought",
+        "text": "Take Stair A back up to the first floor."
+      }
+    ],
+    "hint_loop_1": [
+      {
+        "speaker": "thought",
+        "text": "Something about this corridor is wrong. I have to really look."
+      }
+    ],
+    "hint_loop_2": [
+      {
+        "speaker": "thought",
+        "text": "If anything is out of place, turn back. If nothing is, walk to the far EXIT door."
+      }
+    ],
+    "hint_bag_1": [
+      {
+        "speaker": "thought",
+        "text": "Check my bag... why?"
+      }
+    ],
+    "hint_bag_2": [
+      {
+        "speaker": "thought",
+        "text": "Open the BAG and look inside."
+      }
+    ],
+    "hint_stairs_1": [
+      {
+        "speaker": "thought",
+        "text": "There has to be another way out. The stairs?"
+      }
+    ],
+    "hint_stairs_2": [
+      {
+        "speaker": "thought",
+        "text": "Stair A. If going up doesn't work... try going down."
+      }
+    ],
+    "hint_keep_down_1": [
+      {
+        "speaker": "thought",
+        "text": "Kavin said to keep going down."
+      }
+    ],
+    "hint_keep_down_2": [
+      {
+        "speaker": "thought",
+        "text": "Keep walking down Stair A until the sign says 2. Then open the door."
+      }
+    ],
+    "hint_room_204_1": [
+      {
+        "speaker": "thought",
+        "text": "Two zero four. Kavin's ID."
+      }
+    ],
+    "hint_room_204_2": [
+      {
+        "speaker": "thought",
+        "text": "Room 204 is the last classroom on the left of this corridor."
+      }
+    ],
+    "hint_f2_down_1": [
+      {
+        "speaker": "thought",
+        "text": "I need a way down from here."
+      }
+    ],
+    "hint_f2_down_2": [
+      {
+        "speaker": "thought",
+        "text": "At the end of the corridor, past the lift, take the stair down."
+      }
+    ],
+    "hint_b1_1": [
+      {
+        "speaker": "thought",
+        "text": "Records. Whatever happened here is written down somewhere."
+      }
+    ],
+    "hint_b1_2": [
+      {
+        "speaker": "thought",
+        "text": "This is as far as it goes for now. Chapter 4 isn't built yet."
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="The Last Attendance"
+config/description="First-person psychological horror. Milestone M0+M1 greybox."
+run/main_scene="res://scenes/boot.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameState="*res://scripts/game_state.gd"
+AudioDirector="*res://scripts/audio_director.gd"
+Dialogue="*res://scripts/dialogue.gd"
+Autotest="*res://scripts/autotest.gd"
+TouchBridge="*res://scripts/touch_bridge.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[importer_defaults]
+
+texture={
+"compress/mode": 1,
+"compress/lossy_quality": 0.8,
+"mipmaps/generate": true
+}
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=false
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+textures/default_filters/anisotropic_filtering_level=2
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
+
+[shader_globals]
+
+g_light_level={
+"type": "float",
+"value": 1.0
+}
+g_light_g={
+"type": "float",
+"value": 1.0
+}
+g_light_b={
+"type": "float",
+"value": 1.0
+}
+g_lamp_tint={
+"type": "color",
+"value": Color(0.92, 0.98, 1, 1)
+}
+g_ambient={
+"type": "color",
+"value": Color(0.09, 0.095, 0.11, 1)
+}
+
+[last_attendance]
+
+art_v2=true
